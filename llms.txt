@@ -1,7 +1,8 @@
 ## Pages
-- [AIYatra — Open-Source AI Community](/): Three pillars: free hands-on meetups every Saturday, the Student Ambassador Program, and AIYatra Research Labs.
-- [Student Ambassador Program — AIYatra](/ambassadors): Turn your campus into an AI research and builder chapter — a 9-month journey for B.Tech and M.Sc students.
+- [AIYatra — Open-Source AI Community](/): Three pillars: free hands-on meetups every Saturday, AIYatra Research Labs, and the AIYatra AI-Native Agency.
 - [AI Yatra Labs — AIYatra](/labs): Curated arXiv and AlphaXiv reading lists across small language models, agent harnesses, transformer layers, and new architectures.
+- [AI-Native Agency — AIYatra](/agency): AIYatra builds AI support agents, document automation, knowledge assistants, sales automation, AI-powered apps and private AI for businesses, at a fixed price.
+- [Careers — AIYatra](/careers): Full-time, work-from-office roles in Hyderabad for fresh graduates: AI research and a social media and community manager. Apply by email.
 - [Blog — AIYatra](/blog): Session recaps, tutorials and guest posts from the AIYatra community.
 - [Write for AIYatra — Blog](/blog/write): How to submit a guest post: write in the visual editor, get it reviewed, see it published.
 - [How to write a guest post — AIYatra Blog](/blog/guide): The full writing guide: review process, every editor field, formatting, and a pre-submission checklist.
