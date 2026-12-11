@@ -1,0 +1,1 @@
+import{c as s}from"./index-DqCtoAQ6.js";const e=s("Check",[["path",{d:"M20 6 9 17l-5-5",key:"1gmf2c"}]]);const c=s("Minus",[["path",{d:"M5 12h14",key:"1ays0h"}]]);const h=s("Plus",[["path",{d:"M5 12h14",key:"1ays0h"}],["path",{d:"M12 5v14",key:"s699le"}]]);export{e as C,c as M,h as P};
